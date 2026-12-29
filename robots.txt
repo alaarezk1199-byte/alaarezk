@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alaarezk1199-byte.github.io/alaarezk/sitemap.xml
