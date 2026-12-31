@@ -33,3 +33,7 @@ footer .mail:hover{border-color:var(--ac)}
 footer .mail svg{width:18px;height:18px;fill:currentColor;opacity:.85;flex:none}
 footer .cr{margin:0;font-size:.78rem}
 @media(min-width:680px){body{font-size:18px}.novel{grid-template-columns:300px 1fr;align-items:start;gap:26px}.cover img{max-width:none}h1,.meta{text-align:right}.buy{justify-content:flex-start}section{padding-top:6px}.novel > section{grid-column:1 / -1}.rv{grid-template-columns:1fr 1fr}}
+
+/* روابط داخل القوائم النصية (صفحة المعرض) */
+.steps a{color:var(--ac);text-decoration:none;border-bottom:1px solid var(--ln)}
+.steps a:hover{border-color:var(--ac);color:var(--ink)}
